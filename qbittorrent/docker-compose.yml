@@ -11,7 +11,7 @@ services:
       - VPN_SERVICE_PROVIDER="private internet access"
       - VPN_TYPE=openvpn
       - TZ=Europe/Brussels
-      - SERVER_REGIONS=Netherlands
+      - SERVER_REGIONS=${SERVER_REGIONS}
       - OPENVPN_PROTOCOL=tcp
       - OPENVPN_USER=${OPENVPN_USER}
       - OPENVPN_PASSWORD=${OPENVPN_PASSWORD}
