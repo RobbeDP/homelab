@@ -3,11 +3,10 @@ services:
     image: ghcr.io/gethomepage/homepage:latest
     container_name: homepage
     environment:
-      - HOMEPAGE_ALLOWED_HOSTS=${DOMAIN},${SERVER_IP}:3000
+      - HOMEPAGE_ALLOWED_HOSTS=${DOMAIN},www.${DOMAIN}
+      - HOMEPAGE_VAR_DOMAIN=${DOMAIN}
       - PUID=1000
       - PGID=1000
-    ports:
-      - 3000:3000
     env_file:
       - .env
     volumes:

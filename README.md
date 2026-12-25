@@ -23,6 +23,8 @@ for dir in ./*; do
 done
 ```
 
+Set `LAN_BIND_IP` in `gateway/.env` to the server's reserved LAN address. Caddy remains reachable over Tailscale and also listens on HTTPS at that LAN address; app ports are not published directly. Configure local DNS so the service hostnames (for example, `jellyfin.<DOMAIN>`) resolve to the LAN address. Do not forward port 443 from your router if these routes should remain private.
+
 ## Start a service
 
 Change into the directory of the service you want to run, then start it with Docker Compose:

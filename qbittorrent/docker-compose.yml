@@ -13,14 +13,13 @@ services:
       - TZ=Europe/Brussels
       - SERVER_REGIONS=Netherlands
       - OPENVPN_PROTOCOL=tcp
+      - FIREWALL_INPUT_PORTS=8080
       - OPENVPN_USER=${OPENVPN_USER}
       - OPENVPN_PASSWORD=${OPENVPN_PASSWORD}
     volumes:
       - ./gluetun:/gluetun
     networks:
       - proxy
-    ports:
-      - 8080:8080
     restart: unless-stopped
 
   qbittorrent:

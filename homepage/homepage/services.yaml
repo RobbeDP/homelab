@@ -15,10 +15,10 @@
     - qBittorrent:
         icon: qbittorrent
         description: Torrent client
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8080"
+        href: "https://qbittorrent.{{HOMEPAGE_VAR_DOMAIN}}"
         widget:
           type: qbittorrent
-          url: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8080"
+          url: "http://pia:8080"
           username: "{{HOMEPAGE_VAR_QBITTORRENT_USERNAME}}"
           password: "{{HOMEPAGE_VAR_QBITTORRENT_PASSWORD}}"
 
@@ -29,21 +29,21 @@
     - Prowlarr:
         icon: prowlarr
         description: Indexer management
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:9696"
+        href: "https://prowlarr.{{HOMEPAGE_VAR_DOMAIN}}"
 
     - FlareSolverr:
         icon: flaresolverr
         description: Cloudflare bypass service
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8191"
+        href: "https://flaresolverr.{{HOMEPAGE_VAR_DOMAIN}}"
 
 - Media:
     - Jellyfin:
         icon: jellyfin
         description: Media server
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8096"
+        href: "https://jellyfin.{{HOMEPAGE_VAR_DOMAIN}}"
         widget:
             type: jellyfin
-            url: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8096"
+            url: "http://jellyfin:8096"
             key: "{{HOMEPAGE_VAR_JELLYFIN_API_KEY}}"
             version: 2
             enableBlocks: true
@@ -52,19 +52,19 @@
     - Sonarr:
         icon: sonarr
         description: TV show management
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:8989"
+        href: "https://sonarr.{{HOMEPAGE_VAR_DOMAIN}}"
 
     - Radarr:
         icon: radarr
         description: Movie management
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:7878"
+        href: "https://radarr.{{HOMEPAGE_VAR_DOMAIN}}"
 
     - Bazarr:
         icon: bazarr
         description: Subtitle management
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:6767"
+        href: "https://bazarr.{{HOMEPAGE_VAR_DOMAIN}}"
 
     - BookOrbit:
         icon: bookorbit
         description: Book management
-        href: "http://{{HOMEPAGE_VAR_SERVER_IP}}:3001"
+        href: "https://bookorbit.{{HOMEPAGE_VAR_DOMAIN}}"

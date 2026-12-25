@@ -13,6 +13,8 @@ services:
       - /dev/net/tun:/dev/net/tun
     cap_add:
       - NET_ADMIN
+    ports:
+      - "${LAN_BIND_IP:?Set LAN_BIND_IP in gateway/.env to the server's LAN IP}:443:443"
     networks:
       - proxy
     restart: unless-stopped
