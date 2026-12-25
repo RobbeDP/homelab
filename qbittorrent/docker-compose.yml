@@ -21,6 +21,8 @@ services:
       - proxy
     ports:
       - 8080:8080
+    healthcheck:
+      start_period: 2m
     restart: unless-stopped
 
   qbittorrent:
